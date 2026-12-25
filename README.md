@@ -1,5 +1,6 @@
 # FMG-DATASET-FOR-HAND-GRASP-RECOGNITION-USING-FSR-SENSORS
 This repository contains components utilized in the research study entitled "Force Myography-based Approach for Hand Grasp Recognition through FSR Sensor Array". 
+[![DOI](https://zenodo.org/badge/github/1511072138.svg)](https://doi.org/10.5281/zenodo.25623584)
 
 Overview
 
